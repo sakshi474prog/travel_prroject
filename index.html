@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Tourist Safety Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">
+      <div class="icon">ST</div>
+      <div class="title">
+        <h1>Smart Tourist Safety</h1>
+        <p>Monitoring & Incident Response — Prototype UI</p>
+      </div>
+    </div>
+
+    <div class="language">
+      <label>Language</label>
+      <select>
+        <option>English</option>
+        <option>Hindi</option>
+      </select>
+    </div>
+
+    <nav class="tabs">
+      <button class="active">Tourist</button>
+      <button>Hotel</button>
+      <button>Agency</button>
+      <button>Police</button>
+      <button>Checkpost</button>
+    </nav>
+  </header>
+
+  <main class="dashboard">
+    <section class="left">
+      <h2>Tourist Dashboard</h2>
+      <p>Quick actions and overview for Tourist.</p>
+
+      <div class="stats">
+        <div class="card"><h3>Active Tourists</h3><span>2</span></div>
+        <div class="card"><h3>Open Alerts</h3><span>3</span></div>
+        <div class="card"><h3>High-risk Zones</h3><span>7</span></div>
+      </div>
+
+      <div class="buttons">
+        <button class="panic">Panic Button</button>
+        <button class="mock">Mock Alert</button>
+      </div>
+
+      <div class="map-alerts">
+        <div class="map">
+          <h3>Map / Heatmap</h3>
+          <div class="map-placeholder">
+            Map placeholder (Integrate Leaflet/Mapbox)
+          </div>
+          <p>Clusters, heatmaps and live trackers appear here.</p>
+        </div>
+
+        <div class="alerts">
+          <h3>Recent Alerts</h3>
+          <ul>
+            <li>
+              <strong>Entered restricted zone</strong><br />
+              <small>Geo-fence • Cherrapunji - Near Cliff</small>
+              <time>9/25/2025, 9:12:00 AM</time>
+            </li>
+            <li>
+              <strong>Panic button pressed</strong><br />
+              <small>Panic • Shillong Market</small>
+              <time>9/25/2025, 8:50:00 AM</time>
+            </li>
+            <li>
+              <strong>No movement detected</strong><br />
+              <small>Alert</small>
+              <time>9/24/2025, 6:20:00 PM</time>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="quick-actions">
+        <h3>Quick Actions</h3>
+        <button>Generate E-FIR (Police)</button>
+        <button>Export Records</button>
+        <button>Multilingual Help</button>
+      </div>
+
+      <div class="active-ids">
+        <h3>Active IDs</h3>
+        <div class="id-card">
+          <h4>Rahul Sharma</h4>
+          <p>Shillong - Cherrapunji</p>
+          <small>DTID-1001</small>
+        </div>
+        <div class="id-card">
+          <h4>Ananya Roy</h4>
+          <p>Kaziranga</p>
+          <small>DTID-1002</small>
+        </div>
+      </div>
+
+      <div class="connectivity">
+        <h3>Connectivity</h3>
+        <p>IoT devices: <span>24 online</span></p>
+        <small>Battery & signal statuses available in device management view.</small>
+      </div>
+    </aside>
+  </main>
+
+  <section class="digital-id">
+    <h2>Digital Tourist ID</h2>
+    <p>Create and manage your temporary digital ID (mock issuance).</p>
+
+    <form class="id-form">
+      <div class="row">
+        <input type="text" placeholder="Full name" />
+        <select>
+          <option>Passport</option>
+          <option>Aadhaar</option>
+        </select>
+      </div>
+      <div class="row">
+        <input type="text" placeholder="ID number" />
+        <input type="text" placeholder="Emergency contact" />
+      </div>
+      <textarea placeholder="Trip itinerary"></textarea>
+
+      <div class="actions">
+        <button type="button" class="issue">Issue Digital ID</button>
+        <button type="button" class="share">Share Live Location</button>
+      </div>
+    </form>
+
+    <div class="your-ids">
+      <h3>Your IDs</h3>
+      <div class="id-card">
+        <h4>Rahul Sharma</h4>
+        <p>Shillong - Cherrapunji</p>
+        <small>DTID-1001</small>
+      </div>
+      <div class="id-card">
+        <h4>Ananya Roy</h4>
+        <p>Kaziranga</p>
+        <small>DTID-1002</small>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
